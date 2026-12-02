@@ -72,6 +72,10 @@ cd hooks
 ls
 ```
 
+
+## Workflow 
+- create yaml 
+- 
 ## Set up källor: 
 
 Startsida: https://docs.astral.sh/ruff/
@@ -86,3 +90,5 @@ Regler: https://docs.astral.sh/ruff/rules/ listar alla regelkoder, till exempel 
 Formatering: https://docs.astral.sh/ruff/formatter/ beskriver ruff format och hur det skiljer sig från Black.
 
 Editor-integration: https://docs.astral.sh/ruff/editors/ visar hur du får ruff att köra automatiskt i VS Code, vilket ni redan har en .vscode/settings.json för.
+
+
