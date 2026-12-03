@@ -1,30 +1,30 @@
 services:
   # Backend 
-  backend: 
+  backend:
     container_name: backend
+    platform: "linux/amd64"
     build:
       context: . #this folder (root where docker-compose is)
-      dockerfile: dockerfiles/backend.dockerfile 
+      dockerfile: dockerfiles/backend.dockerfile
     ports:
       - "8000:8000"
     #injects variables from .env into the container that we spin up 
     env_file:
       - .env
-    image: backend.v1
+    image: acrdemovhig7g.azurecr.io/backend:latest
   #Frontend 
-  frontend: 
+  frontend:
     container_name: frontend
+    platform: "linux/amd64"
     build:
       context: . #this folder (root where docker-compose is)
-      dockerfile: dockerfiles/frontend.dockerfile 
+      dockerfile: dockerfiles/frontend.dockerfile
     ports:
       - "8501:8501"
     depends_on:
       - backend
 
-    environment: 
+    environment:
       - API_URL=http://backend:8000
 
-    image: frontend.v1
-
-
+    image: acrdemovhig7g.azurecr.io/frontend:latest
